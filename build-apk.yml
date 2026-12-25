@@ -24,7 +24,7 @@ jobs:
       - name: Extract Android Project
         run: |
           mkdir android-project
-          unzip -o BABAR_MOBILE_POS_ICON_PRINT_FIXED.zip -d android-project
+          unzip -o BABAR_MOBILE_POS_GITHUB_READY.zip -d android-project
 
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v4
